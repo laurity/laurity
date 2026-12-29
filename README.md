@@ -1,90 +1,76 @@
-# Hey devs! 👋
+<p>
+<picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/cabecera-movil-estatica.svg">
+  <source media="(max-width: 640px)" srcset="./assets/cabecera-movil.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cabecera-estatica.svg">
+  <img src="./assets/cabecera.svg" width="100%" alt="Laura López, desarrolladora front-end. Maquetación web. Su nombre ocupa el contenido de un modelo de caja de CSS que se adapta de escritorio a móvil.">
+</picture>
+</p>
 
-👩‍💻 Hi there, I'm Laura a 25 year old based in Spain 🇪🇸. I specialize in frontend development, where I love exploring the creative side of user interfaces. Welcome to my repository, where the worlds of code and visual storytelling come together! 🚀✨
+**Desarrolladora front-end** · Asturias, España
 
-🌐 About Me:
-<img align="right" width="300" padding="2" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTB1dmVjbXVoZHBwOXliaDA1dXExOWg4ZDI2c2M1MG8xaWZwbHpmcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VDGeLW6lqI9qyctnV3/giphy.gif"/>
+Convierto diseños de Figma en interfaces accesibles y adaptables a cualquier pantalla, cuidando el rendimiento y los pequeños detalles.
 
+<a href="https://www.linkedin.com/in/laura-lopez-alonso/"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:lauralopez166@gmail.com"><img src="./assets/email.svg" alt="Escríbeme"></a>
 
-```javascript
-const lauraLopez = {
-  name: "Laura López",
-  primarySkillset: "Javascript", "PHP",
-  languages: ["JavaScript", "PHP", "MySQL", "React", "Laravel"]
-};
+## Lo que mejor se me da
 
-console.log(HELLO WORLD!!!!!);
-```
+<p align="center">
+  <img src="./assets/flexbox.svg" width="273" alt="Flexbox: bloques repartidos con space-between">
+  <img src="./assets/grid.svg" width="273" alt="CSS Grid: áreas de distinto tamaño sobre una retícula">
+  <img src="./assets/responsive.svg" width="273" alt="Responsive: la misma página en escritorio y en móvil">
+  <img src="./assets/design-systems.svg" width="273" alt="Design systems: componentes de una misma familia">
+  <img src="./assets/accesibilidad.svg" width="273" alt="Accesibilidad: contraste alto y foco visible">
+  <img src="./assets/figma-a-web.svg" width="273" alt="De Figma a la web: del boceto a la interfaz terminada">
+</p>
 
-💻 Languages & Tools:
+## 🧰 El stack
 
-<code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"
-    alt="Logo javascript"/></code>
-<code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"
-    alt="Logo git"/></code>
-<code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"
-    alt="Logo HTML"/></code>
-<code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"
-    alt="Logo CSS"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/fbceb94436312b6dacde68d122a5b9c7d11f9524/topics/aws/aws.png"
-    alt="Logo AWS"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/bootstrap/bootstrap.png"
-    alt="Logo Bootstrap"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/56a826d05cf762b2b50ecbe7d492a839b04f3fbf/topics/laravel/laravel.png"
-    alt="Logo Laravel"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/ccc16358ac4530c6a69b1b80c7223cd2744dea83/topics/php/php.png"
-    alt="Logo Php"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"
-    alt="Logo React"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png"
-    alt="Logo SQL"/></code>
-    <code><img
-    height="30"
-    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png"
-    alt="Logo Linux"/></code>
-    <code><img
-    height="30"
-    src="https://www.adobe.com/content/dam/cc/icons/photoshop.svg"
-    alt="Logo PS"/></code>
-    <code><img
-    height="30"
-    src="https://www.adobe.com/content/dam/cc/icons/premiere.svg"
-    alt="Logo Premiere"/></code>
-    <code><img
-    height="30"
-    src="https://www.adobe.com/content/dam/cc/icons/lightroom-cc.svg"
-    alt="Logo Lightroom"/></code>
-    
+Lo que uso.
 
+**Web**
 
-## Status
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=laurity&layout=donut)](https://github.com/anuraghazra/github-readme-stats)
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=laurity&show_icons=true&theme=radical)
+<p>
+  <img src="https://cdn.simpleicons.org/html5/E34F26" width="38" height="38" alt="HTML5">
+  <img src="https://cdn.simpleicons.org/css/1572B6" width="38" height="38" alt="CSS3">
+  <img src="https://cdn.simpleicons.org/sass/CC6699" width="38" height="38" alt="SASS">
+  <img src="https://cdn.simpleicons.org/bem/8CB6C0" width="38" height="38" alt="BEM">
+  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="38" height="38" alt="JavaScript">
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="38" height="38" alt="React">
+  <img src="https://api.iconify.design/mdi/leaf.svg?color=%238BC34A" width="38" height="38" alt="Twig">
+  <img src="https://cdn.simpleicons.org/php/777BB4" width="38" height="38" alt="PHP">
+  <img src="https://cdn.simpleicons.org/symfony/8B949E" width="38" height="38" alt="Symfony">
+</p>
 
-[linkedin]: https://www.linkedin.com/in/laura-lopez-alonso/
-<br>
+**Diseño y flujo de trabajo**
 
-## 📫 Contact me
-👔 [LinkedIn][linkedin]
+<p>
+  <img src="https://cdn.simpleicons.org/figma/F24E1E" width="38" height="38" alt="Figma">
+  <img src="https://cdn.simpleicons.org/git/F05032" width="38" height="38" alt="Git">
+  <img src="https://cdn.simpleicons.org/gitlab/FC6D26" width="38" height="38" alt="GitLab">
+  <img src="https://cdn.simpleicons.org/claudecode/D97757" width="38" height="38" alt="Claude Code">
+  <img src="https://cdn.simpleicons.org/githubcopilot/A371F7" width="38" height="38" alt="GitHub Copilot">
+  <img src="https://cdn.simpleicons.org/cypress/69D3A7" width="38" height="38" alt="Cypress">
+  <img src="https://cdn.simpleicons.org/googleanalytics/E37400" width="38" height="38" alt="Google Analytics 4">
+</p>
 
-📧 Feel free to drop me an email at lauralopezalonsodev@gmail.com.
+<!--
+## Proyectos
+
+Cuando tengas el primero, quita las marcas de comentario y rellena la tabla (un <td> por proyecto).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://"><img src="./assets/proyecto.png" alt="Captura del proyecto"></a>
+      <h3>Nombre del proyecto</h3>
+      Qué es y qué resuelve, en una frase.
+    </td>
+  </tr>
+</table>
+-->
+
+## ¿Maquetamos algo juntos?
+
+Escríbeme a **[lauralopez166@gmail.com](mailto:lauralopezalonsodev@gmail.com)** o búscame en **[LinkedIn](https://www.linkedin.com/in/laura-lopez-alonso/)**.
